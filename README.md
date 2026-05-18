@@ -1,1 +1,1 @@
-# kashiriinternetcafe
+# kashiriinternetcafe.github.io
